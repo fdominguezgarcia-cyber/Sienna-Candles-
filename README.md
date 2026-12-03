@@ -1,2 +1,6 @@
-# Sienna-Candles-
-Este desarrollo web, contiene el html, css y js de una tienda online de ventas de velas
+# Tienda online - Sienna-Candles-
+## Nombre: Fernanda Domínguez
+
+Este proyecto es una tienda online de velas.
+
+Este dearrollo puede ser utilizado siempre y cuendo se cite al auttor.
