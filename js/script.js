@@ -187,3 +187,78 @@ videoCards.forEach((card) => {
     }
   });
 });
+
+//MENU DE VELAS SIENNA//
+
+const productossienna = [
+    {
+      id: 1,
+      nombre: "Sea Shell",
+      categoria: "velas",
+      image:"img/concha.png",
+      etiqueta: "Velas",
+      descripcion: "Carne artesanal a la parrilla, queso cheddar, lechuga fresca y salsa de la casa.",
+      precio: 145
+    },
+    {
+      id: 2,
+      nombre: "Coconut",
+      categoria: "velas",
+      image:"img/ Coconut.png",
+      etiqueta: "Velas",
+      descripcion: "Vela aromatica de coco",
+      precio: 185
+    },
+    {
+      id: 3,
+      nombre: "Corazón",
+      categoria: "velas",
+      image:"img/ corazón.jpg",
+      etiqueta: "Velas",
+      descripcion: "Salchicha americana, papita fosforito, salsa tártara, piña y queso rallado.",
+      precio: 115
+    },
+    {
+      id: 4,
+      nombre: "Lavande candle",
+       categoria: "velas",
+      image:"img/ Lavanda.png",
+      etiqueta: "Velas",
+      descripcion: "Vela aromatica de lavanda",
+      precio: 130
+    },
+    {
+      id: 5,
+      nombre: "Eucalipto candle",
+       categoria: "velas",
+      image:"img/ Eucalipto.png",
+      etiqueta: "Velas",
+      descripcion: "Vela aromatica de Eucalipto",
+      precio: 65
+    },
+    {
+      id: 6,
+      nombre: "Floral candle",
+       categoria: "velas",
+      image:"img/ Floral.png",
+      etiqueta: "Velas",
+      descripcion: "Vela en forma de dlor",
+      precio: 75
+    },
+    {
+      id: 7,
+      nombre: "Limonada de Coco",
+      categoria: "bebidas",
+      etiqueta: "Bebidas",
+      descripcion: "Refrescante limonada natural cremosa preparada al momento.",
+      precio: 60
+    },
+    {
+      id: 8,
+      nombre: "Malteada de Vainilla",
+      categoria: "bebidas",
+      etiqueta: "Bebidas",
+      descripcion: "Helado artesanal batido con crema chantilly.",
+      precio: 85
+    }
+  ];

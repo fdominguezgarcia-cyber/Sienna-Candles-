@@ -49,12 +49,23 @@
       <a class="main-nav__link" href="#contacto">Contacto</a>
     </nav>
 
+    <!--Icono del carrito de compra-->
+<div class="header-carry">
+
+  <button class="cart-trigger" id="cart-trigger" type="button" aria-label="Abrir carro de compras">
+          <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+          <span class="cart-trigger__label">Carrito</span>
+          <span class="cart-trigger__count" id="cart-count">0</span>
+        </button>
+
+
 
     <!-- MODAL para pantallas pequeñas -->
     <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
       <span class="menu-toggle__line"></span>
       <span class="menu-toggle__line"></span>
     </button>
+    </div>
     </div>
   </header>
 
@@ -91,8 +102,8 @@
 
         <div class="media-card__content">
           <p class="media-card__number"> SIENNA CANDLES</p>
-          <h2 class="media-card__title">VELAS<br>AROMÁTICAS</h2>
-          <a class="media-card__link" href="#contacto">Más velas <span aria-hidden="true">↗</span></a>
+          <h2 class="media-card__title">EL ARTE DE<br>LOS DETALLES.</h2>
+          <a class="media-card__link" href="#contacto">Explorar colección <span aria-hidden="true">↗</span></a>
         </div>
       </article>
 
@@ -105,9 +116,9 @@
           loop
           playsinline
           preload="metadata"
-          poster="img/hero.mp4"
+          poster="img/HERO.mp4"
           aria-label="Video de presentación">
-          <source src="img/hero.mp4" type="video/mp4">
+          <source src="img/HERO.mp4" type="video/mp4">
           Tu navegador no puede reproducir este video.
         </video>
 
@@ -118,9 +129,9 @@
 
         <!-- Texto que aparece sobre el panel -->
         <div class="media-card__content">
-          <p class="media-card__number"> ARÓMAS QUE CONECTAN</p>
-          <h2 class="media-card__title">RECUERDOS<br>AROMÁTICOS</h2>
-          <a class="media-card__link" href="#contacto">Descubrir <span aria-hidden="true">↗</span></a>
+          <p class="media-card__number">AROMAS QUE INSPIRAN</p>
+          <h2 class="media-card__title">UN TOQUE DE MAGIA<br>EN CADA RINCÓN.</h2>
+          <a class="media-card__link" href="#contacto">Descubrir más <span aria-hidden="true">↗</span></a>
         </div>
 
 
@@ -135,7 +146,7 @@
         <!-- Reemplaza proyectos.jpg por el nombre de tu fotografía. -->
         <img
           class="media-card__media media-card__image"
-          src="img/Hero 2.png"
+          src="img/Hero 2.jpg"
           alt="Fotografía que representa mis proyectos"
           loading="lazy">
 
@@ -144,9 +155,9 @@
 
 
         <div class="media-card__content">
-          <p class="media-card__number">SIENNA CANDLES</p>
-          <h2 class="media-card__title">ENCIENDE<br>MOMENTOS</h2>
-          <a class="media-card__link" href="#contacto">Ver proyectos <span aria-hidden="true">↗</span></a>
+          <p class="media-card__number">CREACIONES ESPECIALES</p>
+          <h2 class="media-card__title">HECHO CON AMOR,<br>PENSADO PARA TI.</h2>
+          <a class="media-card__link" href="#contacto">Ver personalizados <span aria-hidden="true">↗</span></a>
         </div>
       </article>
 
@@ -172,14 +183,16 @@
       </div>
 
 
-  <!--Entregable 4 -->
+  <!--Seccion para el carrito de compras -->
+
+  <div class="sienna-grid" id="sienna-grid"></div> </section>
 
  <!---Seccion para las promosiones, noticias u ofertas-->
 <section id="contacto" class="newsletter">
       <div class="container newsletter-inner">
         <div>
-          <h2>¡No te pierdas lo último!</h2>
-          <p>Suscríbete para recibir noticias e historias.</p>
+          <h2>¡NO TE PIERDAS LAS PROMOS DEL MES!</h2>
+          <p>Registrate para ser el primero en saber sobre nuestras ofertas especiales.</p>
         </div>
         <form id="subscribeForm" class="subscribe-form" novalidate>
           <input id="email" type="email" placeholder="Tu correo electrónico" required />
@@ -189,7 +202,36 @@
       </div>
     </section>
 
+<!--=======================IMPORTANTE: CARRO DE COMPRAS ===================-->
+<div class="cart-sienna" id="cart-sienna" hidden></div>
 
+
+  <!-- Panel lateral (drawer) del carrito de compras -->
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Carrito de compras" aria-hidden="true">
+    <div class="cart-sienna-header">
+      <h3>Tu Pedido</h3>
+      <button class="cart-close" id="cart-close" type="button" aria-label="Cerrar carrito">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+    </div>
+
+
+    <div class="cart-sienna-body" id="cart-items">
+      <p class="cart-empty">Tu carrito está vacío. Agrega productos desde el menú.</p>
+    </div>
+
+
+    <div class="cart-sienna-footer">
+      <div class="cart-total-row">
+        <span>Total</span>
+        <strong id="cart-total">$0 MXN</strong>
+      </div>
+      <div class="cart-footer-actions">
+        <button class="btn-secondary" id="cart-clear" type="button">Vaciar</button>
+        <button class="btn-primary" id="cart-checkout" type="button">Finalizar pedido</button>
+      </div>
+    </div>
+  </aside>
 
     <!--SECCION FOOTER-->
 <div class="container footer-sienna-candles">
