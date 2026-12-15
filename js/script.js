@@ -203,7 +203,7 @@ const productossienna = [
       id: 2,
       nombre: "Coconut",
       categoria: "velas",
-      image:"img/coconut.png",
+      image:"img/Coconut.png",
       etiqueta: "Velas",
       descripcion: "Déjate envolver por un aroma dulce y tropical a coco. Perfecta para crear una atmósfera cálida, fresca y acogedora.",
       precio: 149
@@ -230,7 +230,7 @@ const productossienna = [
       id: 5,
       nombre: "Eucalyptus",
       categoria: "velas",
-      image:"img/Eucalipto.png",
+      image:"img/eucalipto.png",
       etiqueta: "Velas",
       descripcion: "Una fragancia fresca y herbal que transforma tu ambiente en un espacio de calma y tranquilidad.",
       precio: 159
@@ -239,7 +239,7 @@ const productossienna = [
       id: 6,
       nombre: "Peach Blossom",
       categoria: "velas",
-      image:"img/peach.png",
+      image:"img/Peach.png",
       etiqueta: "Velas",
       descripcion: "Una fragancia dulce y frutal inspirada en el durazno. Ideal para llenar tus espacios de una sensación fresca y acogedora.",
       precio: 119
@@ -250,7 +250,7 @@ const productossienna = [
       id: 7,
       nombre: "Self Care Kit",
       categoria: "kits",
-      image:"img/kit.png",
+      image:"img/Kit.png",
       etiqueta: "Kits",
       descripcion: "Un conjunto especial para disfrutar de un momento de autocuidado. Ideal para consentirte o sorprender a alguien especia",
       precio: 349
@@ -287,7 +287,7 @@ const productossienna = [
       id: 11,
       nombre: "Sienna Wax Melts",
       categoria: "kits",
-      image:"img/figuritas.png",
+      image:"img/Figuritas.png",
       etiqueta: "Kits",
       descripcion: "Pequeñas piezas de cera aromática para utilizar en quemadores y llenar tus espacios con tus fragancias favoritas.",
       precio: 119
@@ -308,7 +308,7 @@ const productossienna = [
       id: 13,
       nombre: "Twisted Elegance",
       categoria: "personalizados",
-      image:"img/palito.png",
+      image:"img/Palito.png",
       etiqueta: "Personalizados &amp; Extras",
       descripcion: "Velas alargadas con un diseño retorcido y elegante. El complemento perfecto para una decoración minimalista y sofisticada.",
       precio: 139
@@ -317,7 +317,7 @@ const productossienna = [
       id: 14,
       nombre: "Floral Bloom",
       categoria: "personalizados",
-      image:"img/floral.png",
+      image:"img/Floral.png",
       etiqueta: "Personalizados &amp; Extras",
       descripcion: "Una vela con diseño de flor que combina delicadeza y elegancia. Un detalle ideal para decorar o regalar.",
       precio: 119
@@ -344,7 +344,7 @@ const productossienna = [
       id: 17,
       nombre: "Lumière",
       categoria: "personalizados",
-      image:"img/flotantes.png",
+      image:"img/Flotantes.png",
       etiqueta: "Personalizados &amp; Extras",
       descripcion: "Velas diseñadas para flotar sobre el agua y crear una decoración sutil, romántica y relajante.",
       precio: 119
